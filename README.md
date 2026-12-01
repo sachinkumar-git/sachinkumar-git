@@ -9,11 +9,13 @@
 <br>
 
 <a href="https://github.com/sachinkumar-git">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1200&color=22D3EE&center=true&vCenter=true&width=720&lines=Full-Stack+Developer;AI-Powered+Systems+Builder;Published+Patent+Inventor;Building+Real-World+Software+Systems" alt="Typing Banner">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1200&color=22D3EE&center=true&vCenter=true&width=720&lines=Full-Stack+Developer;AI-Powered+Systems+Builder;Published+Patent+Co-inventor;Building+Real-World+Software+Systems" alt="Typing Banner">
 </a>
 
 <a href="https://www.linkedin.com/in/sachin-sde"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://www.sachinkumar.co.in"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.sachinkumar.co.in">
+  <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Sachin Kumar Software Engineer Portfolio">
+</a>
 <a href="mailto:sachin80510@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://github.com/sachinkumar-git"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
@@ -25,11 +27,10 @@
 
 <div align="center">
 
-Full-Stack Developer & AI Systems Builder<br/>
-building scalable web applications, intelligent systems, and practical solutions for real-world problems.
+Software Engineer | B.Tech CSE (AI/ML) | SRM University-AP <br/>
+Building scalable web applications, intelligent systems, and practical solutions for real-world problems.
 
 </div>
-
 
 ## Featured Technical Research & Systems
 
