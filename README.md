@@ -94,8 +94,8 @@ An autonomous, IoT-integrated retail navigation framework using Computer Vision,
 <td width="50%" align="center" valign="top">
   <img
     width="100%"
-    src="https://ghstats.dev/api/langs?username=sachinkumar-git&layout=bar&bg=0D1117&text=E6EDF3&title_color=22D3EE&icon_color=22D3EE&border_color=171B3A&hide_border=true&border_radius=12"
-    alt="Top Languages"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=sachinkumar-git&layout=compact&langs_count=8&bg_color=0D1117&title_color=22D3EE&text_color=E6EDF3&hide_border=true"
+    alt="Sachin Kumar's Top GitHub Languages"
   />
 </td>
 
