@@ -27,7 +27,7 @@
 
 <div align="center">
 
-Software Engineer | B.Tech CSE (AI/ML) | @ SRM University-AP <br/>
+Software Engineer | B.Tech CSE (AI/ML) | SRM University-AP <br/>
 Building scalable web applications, intelligent systems, and practical solutions for real-world problems.
 
 </div>
